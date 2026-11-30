@@ -26,8 +26,6 @@ const PROPERTIES = [
   { id: 'mismaloya-7202', name: 'Mismaloya 7202', location: 'Mismaloya' },
   { id: 'mismaloya-5705', name: 'Mismaloya 5705', location: 'Mismaloya' },
   // === NO DISPONIBLES PARA RENTA ===
-  { id: 'villa-magna-352a', name: 'Villa Magna 352-A', location: 'Nuevo Vallarta', unavailable: true },
-  { id: 'villa-magna-352b', name: 'Villa Magna 352-B', location: 'Nuevo Vallarta', unavailable: true },
   { id: 'villa-magna-373b', name: 'Villa Magna 373-B', location: 'Nuevo Vallarta', unavailable: true },
   { id: 'nitta-305', name: 'Nitta 305', location: 'Nuevo Vallarta', unavailable: true },
   { id: 'playa-royale-103', name: 'Playa Royale 103', location: 'Nuevo Vallarta', unavailable: true },

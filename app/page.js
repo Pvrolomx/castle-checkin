@@ -170,8 +170,6 @@ const PROPERTIES = [
   { id: 'mismaloya-7202', name: 'Mismaloya 7202', location: 'Mismaloya', beds: 1, baths: 2, guests: 2, photo: '/properties/mismaloya-7202.jpg' },
   { id: 'mismaloya-5705', name: 'Mismaloya 5705', location: 'Mismaloya', beds: 1, baths: 1, guests: 2, photo: '/properties/mismaloya-5705.jpg' },
   // === NOT AVAILABLE FOR RENT ===
-  { id: 'villa-magna-352a', name: 'Villa Magna 352-A', location: 'Nuevo Vallarta', beds: 3, baths: 3, guests: 6, photo: '/properties/villa-magna-352a.jpg', unavailable: true, note: 'Not available for rent' },
-  { id: 'villa-magna-352b', name: 'Villa Magna 352-B', location: 'Nuevo Vallarta', beds: 1, baths: 1, guests: 2, photo: '/properties/villa-magna-352b.jpg', unavailable: true, note: 'Not available for rent' },
   { id: 'villa-magna-373b', name: 'Villa Magna 373-B', location: 'Nuevo Vallarta', beds: 3, baths: 3, guests: 6, photo: '/properties/villa-magna-373b.jpg', unavailable: true, note: 'Not available for rent' },
   { id: 'nitta-305', name: 'Nitta 305', location: 'Nuevo Vallarta', beds: 2, baths: 2, guests: 4, photo: '/properties/nitta-305.jpg', unavailable: true, note: 'Not available for rent' },
   { id: 'playa-royale-103', name: 'Playa Royale 103', location: 'Nuevo Vallarta', beds: 1, baths: 2, guests: 4, photo: '/properties/playa-royale-103.jpg', unavailable: true, note: 'Not available for rent' },
@@ -193,8 +191,6 @@ const PROPERTY_PINS = {
   'avida-408': '4080',
   'mismaloya-7202': '7202',
   'mismaloya-5705': '5705',
-  'villa-magna-352a': '3521',
-  'villa-magna-352b': '3522',
   'villa-magna-373b': '3732',
   'nitta-305': '3050',
   'playa-royale-103': '1030',

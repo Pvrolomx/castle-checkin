@@ -6,18 +6,18 @@ import Link from 'next/link'
 const ADMIN_PIN = '1978'
 
 const PROPERTIES = [
-  { id: 'villa-magna-253a', name: 'Villa Magna 253 A', pin: '2531' },
-  { id: 'villa-magna-253b', name: 'Villa Magna 253 B', pin: '2532' },
-  { id: 'villa-magna-336', name: 'Villa Magna 336', pin: '3360' },
-  { id: 'estrella-502', name: 'V Estrella 502', pin: '5020' },
-  { id: 'casita-1', name: 'Casita 1', pin: '1001' },
-  { id: 'casita-2', name: 'Casita 2', pin: '1002' },
-  { id: 'nitta-102', name: 'Nitta 102', pin: '1020' },
-  { id: 'nitta-404', name: 'Nitta 404', pin: '5959' },
-  { id: 'mismaloya-7202', name: 'Mismaloya 7202', pin: '7202' },
-  { id: 'mismaloya-5705', name: 'Mismaloya 5705', pin: '5705' },
-  { id: 'avida-408', name: 'Avida 408', pin: '4080' },
-  { id: 'cielo-101', name: 'Cielo 101', pin: '1010' },
+  { id: 'villa-magna-253a', name: 'Villa Magna 253 A', pin: '4311' },
+  { id: 'villa-magna-253b', name: 'Villa Magna 253 B', pin: '1951' },
+  { id: 'villa-magna-336', name: 'Villa Magna 336', pin: '3755' },
+  { id: 'vestrella-502', name: 'V Estrella 502', pin: '3703' },
+  { id: 'casita-1', name: 'Casita 1', pin: '7217' },
+  { id: 'casita-2', name: 'Casita 2', pin: '3783' },
+  { id: 'nitta-102', name: 'Nitta 102', pin: '6988' },
+  { id: 'nitta-404', name: 'Nitta 404', pin: '5669' },
+  { id: 'mismaloya-7202', name: 'Mismaloya 7202', pin: '3626' },
+  { id: 'mismaloya-5705', name: 'Mismaloya 5705', pin: '4458' },
+  { id: 'avida-408', name: 'Avida 408', pin: '8841' },
+  { id: 'cielo-101', name: 'Cielo 101', pin: '6349' },
 ]
 
 export default function GeneratePage() {

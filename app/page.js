@@ -153,6 +153,7 @@ const PROPERTIES = [
   // === AVAILABLE FOR RENT (primero) ===
   // NUEVO VALLARTA
   { id: 'villa-magna-253a', name: 'Villa Magna 253-A', location: 'Nuevo Vallarta', beds: 3, baths: 3, guests: 6, photo: '/properties/villa-magna-253a.jpg' },
+  { id: 'villa-magna-253b', name: 'Villa Magna 253-B', location: 'Nuevo Vallarta', beds: 3, baths: 3, guests: 6, photo: '/properties/villa-magna-253b.jpg' },
   { id: 'villa-magna-336', name: 'Villa Magna 336', location: 'Nuevo Vallarta', beds: 3, baths: 3, guests: 6, photo: '/properties/villa-magna-336.jpg' },
   { id: 'nitta-102', name: 'Nitta 102', location: 'Nuevo Vallarta', beds: 1, baths: 1, guests: 3, photo: '/properties/nitta-102.jpg' },
   { id: 'nitta-404', name: 'Nitta 404', location: 'Nuevo Vallarta', beds: 2, baths: 2, guests: 4, photo: '/properties/nitta-404.jpg' },
@@ -177,24 +178,25 @@ const PROPERTIES = [
 ]
 
 const PROPERTY_PINS = {
-  'villa-magna-253a': '2531',
-  'villa-magna-336': '3360',
-  'nitta-102': '1020',
-  'nitta-404': '5959',
-  'playa-royale-603': '6030',
-  'playa-royale-604': '6040',
-  'vestrella-502': '5020',
-  'cielo-101': '1010',
-  'sagitario': '4780',
-  'casita-1': '1001',
-  'casita-2': '1002',
-  'avida-408': '4080',
-  'mismaloya-7202': '7202',
-  'mismaloya-5705': '5705',
-  'villa-magna-373b': '3732',
-  'nitta-305': '3050',
-  'playa-royale-103': '1030',
-  'playa-royale-105': '1050',
+  'villa-magna-253a': '4311',
+  'villa-magna-253b': '1951',
+  'villa-magna-336': '3755',
+  'nitta-102': '6988',
+  'nitta-404': '5669',
+  'playa-royale-603': '1622',
+  'playa-royale-604': '6544',
+  'vestrella-502': '3703',
+  'cielo-101': '6349',
+  'sagitario': '6858',
+  'casita-1': '7217',
+  'casita-2': '3783',
+  'avida-408': '8841',
+  'mismaloya-7202': '3626',
+  'mismaloya-5705': '4458',
+  'villa-magna-373b': '7666',
+  'nitta-305': '5492',
+  'playa-royale-103': '6848',
+  'playa-royale-105': '2066',
 }
 
 const TEXTS = {
